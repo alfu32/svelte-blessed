@@ -1,5 +1,4 @@
-import blessed from 'blessed';
-
+import {blessed} from "./bun-blessed-shims";
 // ---------- Blessed bootstrap ----------
 export const screen = blessed.screen({ smartCSR: true });
 const rootWidget   = blessed.box({ width: '100%', height: '100%' });

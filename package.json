@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "build:console": "vite build --config vite.console.config.mjs",
+    "prebuild:console": "bun scripts/ssr-compile.mjs",
+    "build:console": "bun prebuild:console && vite build --config vite.console.config.mjs",
     "start:console": "bun dist/console.cjs"
   },
   "devDependencies": {

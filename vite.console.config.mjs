@@ -12,7 +12,7 @@ export default defineConfig({
       }
     })
   ],
-  optimizeDeps: { exclude: ['blessed', 'node-html-parser'] },
+  optimizeDeps: { exclude: ['neo-blessed','blessed', 'node-html-parser'] },
   build: {
     outDir: 'dist',
     emptyOutDir: true,
@@ -24,7 +24,7 @@ export default defineConfig({
       fileName: () => 'console.cjs'
     },
     rollupOptions: {
-      external: ['blessed', 'node-html-parser']
+      external: ['neo-blessed','blessed', 'node-html-parser']
     }
   }
 });

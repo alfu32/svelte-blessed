@@ -1,6 +1,6 @@
 <script>
     export let count = 0;
-    export let title = 'Svelte → Blessed (SSR mapper)';
+    export let title = 'Svelte 4 (SSR) → Blessed';
   </script>
   
   <div style="width:100%;height:100%;">
