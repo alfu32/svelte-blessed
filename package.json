@@ -1,0 +1,23 @@
+{
+  "name": "svelte4-blessed",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:console": "vite build --config vite.console.config.mjs",
+    "start:console": "bun dist/console.cjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^2.5.3",
+    "svelte": "^4.2.20",
+    "vite": "^4.5.14"
+  },
+  "dependencies": {
+    "blessed-contrib": "^4.11.0",
+    "neo-blessed": "^0.2.0",
+    "node-html-parser": "^7.0.1"
+  }
+}
